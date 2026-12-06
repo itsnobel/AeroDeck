@@ -4,19 +4,19 @@ This device allows auditing of cybersecurity and performing RF telemetry. It use
 
 ## Why I Built V2 (V1 vs. V2 Comparison)
 
-- Although the Aerodeck V1 looked good, the manual assembly process was very cumbersome. Therefore, Aerodeck V2 has been redesigned in order to be more compact, easy to solder, and powerful.
+- Whilst the Aerodeck V1 had an attractive design, it was not easy to hand solder. For this reason, the Aerodeck has been re-designed to become smaller, easier to solder and increased in power.
 
 - Key Differences in Controller
-Aerodeck V1: Difficult to manually solder the components (QFN) and therefore risky. The device only contains an ESP32-C5. Aerodeck V2: Contains an ESP32-C5-DevKit V2.0. This makes it easier to programme using a USB to UART connection. It also includes a NeoPixel LED, and stable power regulation.
+Aerodeck V1 – Hand soldering (QFN) was difficult. Only the ESP32-C5 is present. Aerodeck V2 – Includes the ESP32-C5-DevKit V2.0, meaning that it can be programmed via a USB to UART port. Additionally, it also features a NeoPixel LED and good voltage regulation.
 
 - Power/Charging
-Aerodeck V1: Complex charging circuitry and 3.3v step down circuit. Increases complexity of the PCB. Grounding could be problematic. Aerodeck V2: Off-board 3 pin 5v module (TP4056 + MT3608 + Latching Switch + 1N5819). This removes complexity in the PCB and allows proper isolation for battery safety.
+Aerodeck V1 – Complex charging and 3.3v voltage reduction circuits. Again, increasing PCB complexity. There was also the potential for grounding issues. Aerodeck V2 – External 3 pin 5v module (TP4056 + MT3608 + Latching Switch + 1N5819). Simplifies PCB design and also allows correct battery isolation for improved safety.
 
 - Screen and Storage
-Aerodeck V1: 0.96” OLED screen. Requires an external SD card. Takes up more board space and increases wiring complexity. Aerodeck V2: 1.8” ST7735 Colour TFT Screen. Internal Micro SD card. Less board space used. Enables real time waterfall charts and meters.
+Aerodeck V1 – 0.96” OLED display. An external SD card is required. More PCB area is occupied and there is greater wiring complexity. Aerodeck V2 – 1.8” ST7735 Colour TFT Display. Built-in Micro SD card. Reduced PCB area. Plus the option of displaying live waterfall graphs and meters.
 
 - Navigation
-Aerodeck V1: 5 separate buttons connected via 5 GPIO pins. Aerodeck V2: 5 buttons connected via a single GPIO pin using a resistor chain. 4 GPIO pins saved, with safe voltages.
+Aerodeck V1 – 5 buttons, each individually linked to a GPIO port. Aerodeck V2 – Again 5 buttons but these are now all linked to one GPIO port using a resistor array. So 4 extra GPIO ports are freed up. Also, voltages remain at safe levels.
 
 - RF/Sensors
 Aerodeck V1: Only CC1101 sub-gigahertz module available. Aerodeck V2: Dual band Wi-Fi 6, 2.4GHz NRF24, Sub-GHz, IR, and 5Hz GPS support.
@@ -27,11 +27,15 @@ Aerodeck V1: Only CC1101 sub-gigahertz module available. Aerodeck V2: Dual band 
 
 ### 1. Schematic Comparison
 * **Aerodeck V1 Schematic:**
+
+
     <img width="1001" height="693" alt="Screenshot 2026-10-11 003418" src="https://github.com/user-attachments/assets/96513c36-19f5-4ac3-922e-22a86ab02f51" />
 
     <img width="1124" height="730" alt="Screenshot 2026-10-09 165233" src="https://github.com/user-attachments/assets/6b0b28b1-cabb-4777-b77c-44d08f9ab4ae" />
 
 * **Aerodeck V2 Schematic:**
+
+
   <img width="999" height="715" alt="Screenshot 2026-11-17 094346" src="https://github.com/user-attachments/assets/fcf96505-4e95-4723-83b5-9d0a3d93357c" />
 
   <img width="1455" height="942" alt="Screenshot 2026-11-14 235020" src="https://github.com/user-attachments/assets/263833dd-8b98-4b74-9a1a-63f7b709c8d7" />
@@ -39,6 +43,8 @@ Aerodeck V1: Only CC1101 sub-gigahertz module available. Aerodeck V2: Dual band 
 
 ### 2. PCB Design and Routing Comparison
 * **Aerodeck V1 PCB Design:**
+
+
   <img width="1386" height="938" alt="Screenshot 2026-10-13 091513" src="https://github.com/user-attachments/assets/7fe98b5d-4317-4ac4-ab2a-7d56045bbf3b" />
 
 * **Aerodeck V2 PCB Design:**
@@ -48,6 +54,8 @@ Aerodeck V1: Only CC1101 sub-gigahertz module available. Aerodeck V2: Dual band 
 
 ### 3. 2D PCB View Comparison
 * **Aerodeck V1 2D View:**
+
+
   <img width="854" height="674" alt="Screenshot 2026-10-12 224936" src="https://github.com/user-attachments/assets/7d5644d4-d5e3-4305-9632-abbd39d61c87" />
 
 
@@ -59,6 +67,8 @@ Aerodeck V1: Only CC1101 sub-gigahertz module available. Aerodeck V2: Dual band 
   <img width="730" height="739" alt="Screenshot 2026-11-18 122959" src="https://github.com/user-attachments/assets/66a675a3-5d66-4dd4-883d-80012061e9ea" />
 
 * **Aerodeck V2 3D View:**
+
+
   <img width="1001" height="774" alt="Screenshot 2026-11-18 123102" src="https://github.com/user-attachments/assets/756781cf-225c-4413-a9f4-d1bf091796c3" />
   <img width="879" height="770" alt="Screenshot 2026-11-18 123210" src="https://github.com/user-attachments/assets/17443928-11bc-425a-a08f-242e8fc8808b" />
 
