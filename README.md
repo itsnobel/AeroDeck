@@ -31,7 +31,6 @@ Aerodeck V1: Only CC1101 sub-gigahertz module available. Aerodeck V2: Dual band 
 
     <img width="1001" height="693" alt="Screenshot 2026-10-11 003418" src="https://github.com/user-attachments/assets/96513c36-19f5-4ac3-922e-22a86ab02f51" />
 
-    <img width="1124" height="730" alt="Screenshot 2026-10-09 165233" src="https://github.com/user-attachments/assets/6b0b28b1-cabb-4777-b77c-44d08f9ab4ae" />
 
 * **Aerodeck V2 Schematic:**
 
