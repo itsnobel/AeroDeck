@@ -37,7 +37,7 @@ Aerodeck V1: Only CC1101 sub-gigahertz module available. Aerodeck V2: Dual band 
 
   <img width="999" height="715" alt="Screenshot 2026-11-17 094346" src="https://github.com/user-attachments/assets/fcf96505-4e95-4723-83b5-9d0a3d93357c" />
 
-  <img width="1455" height="942" alt="Screenshot 2026-11-14 235020" src="https://github.com/user-attachments/assets/263833dd-8b98-4b74-9a1a-63f7b709c8d7" />
+
 
 
 ### 2. PCB Design and Routing Comparison
